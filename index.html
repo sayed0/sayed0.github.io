@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sayed Mohamed</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Inter,sans-serif;
+    background:#f5f5f7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    color:#1d1d1f;
+}
+
+.card{
+    width:380px;
+    background:white;
+    border-radius:32px;
+    overflow:hidden;
+    box-shadow:0 25px 60px rgba(0,0,0,.12);
+}
+
+.header{
+    height:180px;
+    background:linear-gradient(135deg,#000,#444);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.avatar{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    background:#ddd;
+}
+
+.content{
+    padding:28px;
+    text-align:center;
+}
+
+h1{
+    font-size:28px;
+    margin-bottom:6px;
+}
+
+.job{
+    color:#6e6e73;
+    font-size:16px;
+    margin-bottom:24px;
+}
+
+.info{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    margin-bottom:28px;
+}
+
+.info a{
+    text-decoration:none;
+    color:#0071e3;
+    font-weight:500;
+}
+
+.buttons{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.button{
+    text-decoration:none;
+    background:black;
+    color:white;
+    padding:15px;
+    border-radius:16px;
+    font-weight:600;
+    transition:.25s;
+}
+
+.button:hover{
+    background:#333;
+}
+
+.secondary{
+    background:#f2f2f2;
+    color:#111;
+}
+
+.footer{
+    padding:20px;
+    text-align:center;
+    color:#86868b;
+    font-size:13px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<div class="header">
+<img class="avatar" src="profile.jpg" alt="Profile Photo">
+</div>
+
+<div class="content">
+
+<h1>Sayed Mohamed</h1>
+
+<div class="job">
+Senior Software Engineer
+</div>
+
+<div class="info">
+
+<div>📱 <a href="tel:+201234567890">+20 123 456 7890</a></div>
+
+<div>✉️ <a href="mailto:you@email.com">you@email.com</a></div>
+
+<div>🌍 <a href="https://yourwebsite.com">yourwebsite.com</a></div>
+
+<div>📍 Cairo, Egypt</div>
+
+</div>
+
+<div class="buttons">
+
+<a class="button" href="https://wa.me/201234567890">
+WhatsApp
+</a>
+
+<a class="button secondary" href="https://linkedin.com/in/yourprofile">
+LinkedIn
+</a>
+
+<a class="button secondary" href="https://github.com/yourgithub">
+GitHub
+</a>
+
+<a class="button secondary" href="resume.pdf">
+Download Resume
+</a>
+
+</div>
+
+</div>
+
+<div class="footer">
+Designed with  inspired aesthetics
+</div>
+
+</div>
+
+</body>
+</html>
